@@ -1,0 +1,47 @@
+{
+ "version": "1.0.49",
+ "date": "2026-12-19T13:40:31Z",
+ "commit": "25be28cc6c8746f2987200b827cb33a0f00ae4d6",
+ "notes": [
+  "New look, step 1: the first screen opens on Vice City, with Lucia and Jason and a moving strip of standout cars.",
+  "New look, step 2: on a wide screen the steps and Tools stand in a bar at the side, always in view. A small screen keeps them along the top.",
+  "New look, step 3: on the Edit step each place to change has its picture: Vice City for Money, Lucia for Clothes, Jason for Body, the guns, a standout car, and more.",
+  "New look, step 4: every place you open (Money, Cars, Weapons, Clothes and the rest) starts with its own wide picture.",
+  "Look: New / Classic (in Tools) switches between the new look and Save Garage's classic look. Every feature works the same in both, and your choice is kept."
+ ],
+ "notesAr": [
+  "الشكل الجديد، المرحلة الأولى: الشاشة الأولى تفتح على فايس سيتي، مع لوسيا وجيسون وشريط متحرك لأقوى السيارات.",
+  "الشكل الجديد، المرحلة الثانية: على الشاشة العريضة، الخطوات والأدوات صارت بقائمة جانبية تشوفها دايم. الشاشة الصغيرة تبقيها فوق.",
+  "الشكل الجديد، المرحلة الثالثة: في خطوة التعديل كل قسم صار له صورته: فايس سيتي للمال، لوسيا للملابس، جيسون للجسم، الأسلحة، سيارة مميزة، وغيرها.",
+  "الشكل الجديد، المرحلة الرابعة: كل قسم تفتحه (المال، السيارات، الأسلحة، الملابس وغيرها) يبدأ بصورة عريضة خاصة فيه.",
+  "زر «الشكل: جديد / كلاسيكي» (في الأدوات) يبدّل بين الشكل الجديد وشكل Save Garage الكلاسيكي. كل المميزات نفسها بالاثنين، واختيارك ينحفظ."
+ ],
+ "files": {
+  "macos-arm64": {
+   "name": "GaragePro-1.0.49-macos-arm64.zip",
+   "sha256": "73d48fc730e7a67e9a4ef55ba23e9ccf3b37be5eed5b79ad6e7010a58e176364",
+   "size": 44876568
+  },
+  "macos-x86_64": {
+   "name": "GaragePro-1.0.49-macos-x86_64.zip",
+   "sha256": "bada4229b5a492ffb8e488b260334bc7417d7cef4965cb06219b4c40782de91b",
+   "size": 45768755
+  }
+ },
+ "downloads": {
+  "windows-x64": {
+   "name": "GaragePro-1.0.49-windows-x64.zip",
+   "sha256": "17613553ab3868069b7d8000ae6beec42d52dc0bec7e8240e636d8b085b74719",
+   "size": 41770090
+  },
+  "linux-x64": {
+   "name": "GaragePro-1.0.49-linux-x64.tar.gz",
+   "sha256": "95a3565f50a363c837656d870c6d4ec17a8736e7d2be194d70684eb26fd6c967",
+   "size": 55923780
+  }
+ },
+ "source": {
+  "name": "GaragePro-1.0.49-source.tar.gz",
+  "sha256": "68204c0f1d92e26480b3aed6ceec50693889819ed8bf8f583dac2c2583409caa"
+ }
+}
