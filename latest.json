@@ -1,0 +1,46 @@
+{
+ "version": "1.0.81",
+ "date": "2026-12-25T19:13:02Z",
+ "commit": "e6335fa1a61ce7d3c693fe9195a5b052e46720b0",
+ "notes": [
+  "Download GaragePro-…-windows-x64-setup.exe and run it: it installs Garage Pro for you (no administrator), with Start menu and desktop shortcuts, and an uninstaller in Apps & features.",
+  "The setup speaks Arabic and English, and uninstalling keeps your saves unless you tick the box to delete them."
+ ],
+ "notesAr": [
+  "نزّل GaragePro-…-windows-x64-setup.exe وشغّله: يثبّت Garage Pro لحسابك (بدون صلاحية مسؤول)، مع اختصار في قائمة ابدأ وسطح المكتب، وإزالة من «التطبيقات والميزات».",
+  "التثبيت بالعربي والإنجليزي، والإزالة تخلي حفظاتك إلا إذا اخترت حذفها."
+ ],
+ "files": {
+  "macos-arm64": {
+   "name": "GaragePro-1.0.81-macos-arm64.zip",
+   "sha256": "0d244be9b189d4c6bc2dda53e357fad2c40dcd3282707fa78f8fdb7db2a1d37a",
+   "size": 57772200
+  },
+  "macos-x86_64": {
+   "name": "GaragePro-1.0.81-macos-x86_64.zip",
+   "sha256": "f91ac30e2ea73b46821643f3212beb66f38621a72d8fce493c1f8dadf444c3a8",
+   "size": 58655207
+  }
+ },
+ "downloads": {
+  "windows-x64": {
+   "name": "GaragePro-1.0.81-windows-x64.zip",
+   "sha256": "d5864466de22be62e3d998cc0662785d964d29c1be31d7a6f95040c0ae24622f",
+   "size": 57241384
+  },
+  "linux-x64": {
+   "name": "GaragePro-1.0.81-linux-x64.tar.gz",
+   "sha256": "bc0075ef941f2eefa41b1a0aec995cd9ddada60f05eaa8fb238a5f5e1f42a947",
+   "size": 67427019
+  },
+  "windows-x64-setup": {
+   "name": "GaragePro-1.0.81-windows-x64-setup.exe",
+   "sha256": "f1c3c92bab6234f8dac36866664addc649fbc91af4dfe5aa730b54b3cde007b3",
+   "size": 49553378
+  }
+ },
+ "source": {
+  "name": "GaragePro-1.0.81-source.tar.gz",
+  "sha256": "7dca6e30e60ea2f7f31375d8f06ea811434ce7a4638292b96ec97df787392bbe"
+ }
+}
