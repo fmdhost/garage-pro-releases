@@ -1,0 +1,46 @@
+{
+ "version": "1.0.100",
+ "date": "2026-12-28T15:53:41Z",
+ "commit": "b826f73d41da0515cd60e5ce68ef7e42151e2fa4",
+ "notes": [
+  "What's next (Tools): from your save, what's left for 100% (the lines worth the most first) and the trophies left. Do it picks a step for you; Save edits writes it.",
+  "Library (Tools): the game's 333 cars and the people you can play as, with search, class filter, which cars you have, and their pictures."
+ ],
+ "notesAr": [
+  "«الخطوة الجاية» (من الأدوات): من حفظك، وش باقي للـ100% (الأكثر قيمة أول) والكؤوس الباقية. زر «سوّها لي» يختار الخطوة عنك، و«حفظ التعديلات» يكتبها.",
+  "«المكتبة» (من الأدوات): 333 سيارة من اللعبة والشخصيات اللي تقدر تلعب فيها، مع بحث وتصفية بالفئة، ووش عندك من السيارات، وصورها."
+ ],
+ "files": {
+  "macos-arm64": {
+   "name": "GaragePro-1.0.100-macos-arm64.zip",
+   "sha256": "584c393e2001613959e547ec92d67bae6092b116bb6287fafddb38cebedbc39d",
+   "size": 57785639
+  },
+  "macos-x86_64": {
+   "name": "GaragePro-1.0.100-macos-x86_64.zip",
+   "sha256": "04df89e6d1a0d22127b6bc11ac86e52007d966c187d4eebec75cd7563d972b41",
+   "size": 58671086
+  }
+ },
+ "downloads": {
+  "windows-x64": {
+   "name": "GaragePro-1.0.100-windows-x64.zip",
+   "sha256": "19c9fb1370d02042257d94251f0a3148554a45581d7989bb6be205c76bd0cfbd",
+   "size": 57255347
+  },
+  "linux-x64": {
+   "name": "GaragePro-1.0.100-linux-x64.tar.gz",
+   "sha256": "03862e035525fbed1446238e072e53b49436ac461ad77ff332e74c7d46bf40e0",
+   "size": 67445354
+  },
+  "windows-x64-setup": {
+   "name": "GaragePro-1.0.100-windows-x64-setup.exe",
+   "sha256": "ca1ba7a7e43da38f5f3ed06a23c4736d41d4eabc1c880707df349d2167d9ba91",
+   "size": 49656545
+  }
+ },
+ "source": {
+  "name": "GaragePro-1.0.100-source.tar.gz",
+  "sha256": "7b5a6c7004c2ca7709edabcd5881dfab8444236303ec9e2e759a590d4d5eadde"
+ }
+}
